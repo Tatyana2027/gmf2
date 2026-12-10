@@ -514,7 +514,7 @@ body{font-family:var(--f);color:#fff;position:relative;text-align:center;
 .rules3{justify-content:flex-start}.rules3 .btn{text-align:left;font-size:14px;padding:8px 10px}.rules3 .btn b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--p);color:#fff;font-size:12px;margin-right:6px}.rules3 .btn.used{opacity:.45}
 
 </style></head>
-<body>
+<body data-oxy-test>
 <div class="bubbles"><i></i><i></i><i></i><i></i><i></i></div>
 
 <div class="top">
@@ -741,5 +741,6 @@ $('#copyLink').onclick=()=>copyLink($('#copyLink'),location.origin+location.path
 function burst(){ const c=document.createElement('div'); c.className='confetti'; const cols=['#F5C842','#F17FBE','#63B3FF','#34D3C0','#fff']; for(let i=0;i<40;i++){ const p=document.createElement('i'); p.style.left=Math.random()*100+'vw'; p.style.background=cols[i%5]; p.style.animationDelay=(Math.random()*.6)+'s'; c.appendChild(p); } document.body.appendChild(c); setTimeout(()=>c.remove(),3200); }
 
 </script>
+<script src="../oxy-report.js?v=1"></script>
 <script src="/assets/home-err.js?v=2"></script>
 </body></html>
